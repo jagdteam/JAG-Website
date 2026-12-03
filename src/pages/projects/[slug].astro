@@ -5,6 +5,7 @@ import "@fontsource/source-sans-3/700.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import { getCollection } from "astro:content";
+import Analytics from "@vercel/analytics/astro";
 
 export async function getStaticPaths() {
   const projects = await getCollection("projects");
@@ -47,6 +48,7 @@ if (d.explore && isExternal(d.explore.href) && d.explore.href !== d.demo) {
       if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       document.documentElement.dataset.theme = t;
     </script>
+    <Analytics />
   </head>
   <body>
     <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">

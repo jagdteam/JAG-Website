@@ -11,6 +11,7 @@ import "@fontsource/geist-mono/latin-400.css";
 import "@fontsource/geist-mono/latin-500.css";
 import "@fontsource/geist-mono/latin-600.css";
 import "../styles/global.css";
+import Analytics from "@vercel/analytics/astro";
 
 interface Props {
   title: string;
@@ -44,6 +45,7 @@ const abs = (path: string) => (Astro.site ? new URL(path, Astro.site).href : pat
     <meta property="og:image:height" content="512" />
     <meta property="og:image:alt" content="The JAG logo" />
     <meta name="twitter:card" content="summary" />
+    <Analytics />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
