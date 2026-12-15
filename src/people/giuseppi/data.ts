@@ -33,7 +33,7 @@ export const profile: Profile = {
       logo: "/assets/logos/uci-monogram.svg",
       degree: "Master of Computer Science, Director's Fellowship Recipient",
       gpa: "3.93",
-      date: "Expected Dec 2026",
+      date: "Dec 2026",
       place: "Irvine, CA",
     },
     {
