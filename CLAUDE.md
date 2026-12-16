@@ -14,4 +14,4 @@ Members: Johnny (JohnFok119), Andrew (adespinosa14), Giuseppi (giuseppi).
 
 ## Issue Log
 
-- **Project page "← Back" can send visitors to /johnny.** Found 2026-11-02. Resolved: Open. `src/pages/projects/[slug].astro` only calls `history.back()` when `document.referrer` is same-origin; a visitor who arrives in a new tab (links with `target="_blank" rel="noreferrer"`) or directly lands on the hardcoded fallback `/johnny`, even if they came from `/andrew` or `/giuseppi`. No member page links there anymore (every project and BeesEye opens in place, in the side panel); the fallback itself is still open in the shared file.
+- **Project page "← Back" can send visitors to /johnny.** Found 2026-11-02. Resolved: 2026-12-16. `src/pages/projects/[slug].astro` only calls `history.back()` when `document.referrer` is same-origin; a visitor who arrived in a new tab or directly landed on the hardcoded fallback `/johnny`, even if they came from `/andrew` or `/giuseppi`. Fix: the fallback is now the team page `/`.
