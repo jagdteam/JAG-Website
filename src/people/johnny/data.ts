@@ -3,12 +3,12 @@ import type { Profile } from "../../components/member/types";
 export const profile: Profile = {
   name: "Johnny Fok",
   title: "AI/ML Engineer",
-  blurb: ["Focused on computer vision.", "Graduating MCS."],
+  blurb: ["Focused on computer vision.", "MCS, UC Irvine."],
   about: [
     ["Hey, I'm Johnny. I love building things with AI, mostly computer vision. Lately I've been learning how LLMs work, and building and refining my own AI agent harness."],
     ["Outside of that, I'm usually playing video games, watching Formula One, or catching up on anime. I'll also lose an hour to cooking videos or a good fight night."],
     ["To stay active I lift weights and do a little boxing, and lately I've been reading up on kinesiology: how the body moves and gets stronger."],
-    ["Right now I'm an AI/ML Engineer at Human Proximity and finishing my master's at UC Irvine."],
+    ["Right now I'm an AI/ML Engineer at Human Proximity, and I just finished my master's in computer science at UC Irvine."],
   ],
   contactLine: "Hey, feel free to reach out on any of these. I'm always happy to chat!",
   education: [
@@ -17,7 +17,7 @@ export const profile: Profile = {
       logo: "/assets/logos/uci-monogram.svg",
       degree: "Master of Computer Science",
       gpa: "3.85",
-      date: "Expected Dec. 2026",
+      date: "Dec. 2026",
       place: "Irvine, CA",
     },
     {
