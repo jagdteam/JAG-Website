@@ -1,11 +1,11 @@
 ---
 name: "Flip Assistant"
-status: "live · about 30 active installs"
+status: "live · 50 active installs"
 order: 2
 oneLiner: "A free, local RuneLite plugin that tells you what to flip on the Grand Exchange, at what price, and why."
 team: ["Johnny", "Giuseppi"]
 tags: ["Java", "RuneLite", "Python", "Parquet", "LightGBM"]
-description: "Flip Assistant is a RuneLite plugin for Old School RuneScape that suggests what to buy and sell on the Grand Exchange, at what price and in what quantity, and tracks profit. A separate Live graphs window puts every item in one sortable table with price charts. It builds on the open-source (BSD-2) client of the Flipping Copilot plugin and only advises: the one automated step is filling in the suggested price with the E key. A Python pipeline collects prices every 5 minutes from the OSRS Wiki real-time prices API, backfills price history to 2021 and exports daily snapshots, which feed a LightGBM price model in progress. Live on the RuneLite Plugin Hub since December 2026, with 29 active installs by RuneLite's own count on December 24."
+description: "Flip Assistant is a RuneLite plugin for Old School RuneScape that suggests what to buy and sell on the Grand Exchange, at what price and in what quantity, and tracks profit. A separate Live graphs window puts every item in one sortable table with price charts. It builds on the open-source (BSD-2) client of the Flipping Copilot plugin and only advises: the one automated step is filling in the suggested price with the E key. A Python pipeline collects prices every 5 minutes from the OSRS Wiki real-time prices API, backfills price history to 2021 and exports daily snapshots, which feed a LightGBM price model in progress. Live on the RuneLite Plugin Hub since December 2026, with 50 active installs by RuneLite's own count on December 31."
 repo: "https://github.com/JohnFok119/flip-assistant"
 explore: { href: "https://runelite.net/plugin-hub/show/flip-assistant", label: "Get it on RuneLite" }
 demo: "https://flip-assistant.vercel.app"
