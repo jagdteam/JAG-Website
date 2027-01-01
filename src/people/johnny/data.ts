@@ -3,7 +3,7 @@ import type { Profile } from "../../components/member/types";
 export const profile: Profile = {
   name: "Johnny Fok",
   title: "AI/ML Engineer",
-  blurb: ["Focused on computer vision.", "MCS, UC Irvine."],
+  blurb: ["Computer vision, LLMs and full-stack apps.", "MCS, UC Irvine."],
   about: [
     ["Hey, I'm Johnny. I love building things with AI, mostly computer vision. Lately I've been learning how LLMs work, and building and refining my own AI agent harness."],
     ["Outside of that, I'm usually playing video games, watching Formula One, or catching up on anime. I'll also lose an hour to cooking videos or a good fight night."],
@@ -59,7 +59,7 @@ export const profile: Profile = {
     resume: undefined,
   },
   projects: [
-    { local: "clutch", myPart: "Trained the YOLOv11n detector, built the 26-keypoint court model, and designed the shot state machine." },
+    { local: "clutch", myPart: "Did most of the 26-keypoint court model, and worked with Giuseppi on the detector and shot state machine." },
     { local: "heimdall", myPart: "Wrote the sensor node's firmware and the ground control desktop app, and I'm building hold mode." },
     { local: "flip-assistant", myPart: "Designed, directed and shipped the plugin, and built the price data pipeline." },
     { local: "second-ear" },
