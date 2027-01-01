@@ -2,7 +2,7 @@
 company: "eSmart Tech Inc."
 logo: "/assets/logos/esmart.webp"
 place: "San Diego, CA"
-start: "Nov 2020"
+start: "June 2023"
 end: "Sept 2023"
 order: 5
 roles:
@@ -15,21 +15,9 @@ roles:
       "stack": ["Python", "OpenCV", "SolidWorks", "Excel"],
       "bullets":
         [
-          "Replaced subjective visual reads of saliva based diagnostic cartridges with a Python OpenCV pipeline that extracts RGB values and applies noise reduction filters to separate color shifts across chemical concentrations.",
+          "Built a Python image-processing script (OpenCV) that reads each drug test cartridge's color from a photo, so testers no longer had to judge it by eye.",
           "Designed a SolidWorks casing platform for a prototype medical device, cutting manual setup time from 10 min to 1 min.",
           "QA tested 200+ medicinal inhalation devices ahead of an FDA submission, documenting functionality and compliance results for regulatory review.",
-        ],
-    },
-    {
-      "title": "QA Intern",
-      "start": "Nov 2020",
-      "end": "Jan 2021",
-      "summary": "Hardware QA on production circuit boards and wireless modules.",
-      "stack": [],
-      "bullets":
-        [
-          "QA tested 1,000+ production circuit boards.",
-          "Tested functionality of Wi-Fi and Bluetooth modules.",
         ],
     },
   ]

@@ -59,7 +59,7 @@ export const web3formsKey = "a7cb3cd6-29c0-4be7-ba82-a56d8a9a08be";
 export const todo = {
   done: [
     "Win 1st place at the UCI ICS Project Expo 2026",
-    "Launch BeesEye for Human Proximity, used live by 100+ people",
+    "Launch BeesEye for Human Proximity, used live at a 100+ person event",
     "Deliver mobile and web apps for a consumer fitness platform",
     "Start a mobile app, website and admin dashboards for a sports-tech company",
   ],
@@ -136,18 +136,18 @@ export const projects: Project[] = [
       },
       {
         runIn: "How it went.",
-        text: "More than 100 attendees used it live at a UCI event. Then we kept going and made it faster and sharper:",
+        text: "It was used live at a 100+ person UCI networking event. Then we kept going and made it faster and sharper:",
       },
     ],
     resultsHead: ["results", "before → after"],
     results: [
       { label: ["Sign-up to your first matches ", { nowrap: "(local tests)" }], value: "4.9s → 1.0s" },
-      { label: ["Top-match accuracy on hard test cases"], value: "42% → 67%" },
+      { label: ["First-pick match accuracy ", { nowrap: "(synthetic test)" }], value: "17.5% → 50.0%" },
       { label: ["API speed under load"], value: "3x faster" },
     ],
     stack: ["Next.js", "FastAPI", "Firestore", "Pinecone", "OpenAI", "GCP Cloud Run"],
     link: { href: "https://beeseye-web.vercel.app/", label: "Visit the live site" },
-    aside: ["100+ people used", "this live at a UCI", "event. fig. 2 is", "what they saw."],
+    aside: ["used live at a", "100+ person UCI", "event. fig. 2 is", "what they saw."],
     figures: [
       {
         kind: "image",

@@ -15,9 +15,9 @@ roles:
       "stack": ["C#", "Unity", "Oculus SDK", "Python", "JSON"],
       "bullets":
         [
-          "Cut experiment reset time from 60s to 10 to 15s by writing C# state management scripts in Unity that bypass full system rebuilds.",
-          "Implemented in VR administrator controls that let researchers configure test scenarios for fine motor studies covering tremors, joint stiffness, and age related decline.",
-          "Prototyped a spatial telemetry pipeline serializing Oculus tracking data and object velocity metrics into structured JSON, capturing failure points and accuracy thresholds for downstream Python analysis.",
+          "Cut trial reset time from 60s to under 15s by adding controls that reset single objects, so a trial no longer needed a full program restart.",
+          "Added controls to a Unity (C#) VR app so researchers could set up their own test scenarios, for a study of fine motor skills in people with tremors and age-related decline.",
+          "Built a prototype that records headset tracking and object speeds in a VR motor skills study (Oculus, Unity) and saves them as JSON, so the data could be analyzed in Python.",
         ],
     },
   ]
