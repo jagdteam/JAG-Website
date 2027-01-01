@@ -44,7 +44,7 @@ export const profile: Profile = {
     },
     {
       label: "App & Backend",
-      list: ["React Native", "FastAPI", "Flask", "Node.js", "Express", "Firestore", "Supabase Postgres"],
+      list: ["React", "Next.js", "React Native", "FastAPI", "Flask", "Node.js", "Express", "Firestore", "Supabase Postgres"],
     },
     {
       label: "Cloud & DevOps",
@@ -61,7 +61,7 @@ export const profile: Profile = {
   projects: [
     { local: "clutch", myPart: "Trained the YOLOv11n detector, built the 26-keypoint court model, and designed the shot state machine." },
     { local: "heimdall", myPart: "Wrote the sensor node's firmware and the ground control desktop app, and I'm building hold mode." },
-    { local: "flip-assistant", myPart: "Built the plugin and the price data pipeline." },
+    { local: "flip-assistant", myPart: "Designed, directed and shipped the plugin, and built the price data pipeline." },
     { local: "second-ear" },
     { local: "shipwatch" },
     { local: "beeseye" },
